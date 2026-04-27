@@ -226,15 +226,3 @@ We use pytest as the backend testing framework.
 
 6. View the test results:
     - View the test results in the terminal where you ran the test.
-
-## Maintainers
-
-**Frontend：**
-- Hilda Liu - xiaotong.liu3@student.unsw.edu.au
-- Cynthia Chen - yunru.chen1@student.unsw.edu.au
-- Yichen Wang - yichen.wang10@student.unsw.edu.au
-------
-**Backend：**
-- Yingying Xue - yingying.xue@student.unsw.edu.au
-- Alan Tam - a.k.tam@student.unsw.edu.au
-- Yiru Liu - yiru.liu@student.unsw.edu.au
