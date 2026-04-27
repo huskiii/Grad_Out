@@ -1,0 +1,49 @@
+version: "3.9"
+
+services:
+
+  database:
+    build:
+      context: ./database
+      dockerfile: Dockerfile
+    container_name: gradout-database
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin
+      POSTGRES_DB: gradout
+    ports:
+      - "5433:5432"
+    networks:
+      - gradout-network
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: gradout-backend
+    environment:
+      - DB_URL=postgresql://admin:admin@database:5432/gradout
+    volumes:
+      - ./backend/uploads/:/app/uploads
+      - ./backend/photos/:/app/photos
+    ports:
+      - "8000:8000"
+    depends_on:
+      - database
+    networks:
+      - gradout-network
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: gradout-frontend
+    ports:
+      - "5173:3000"  
+    depends_on:
+      - backend
+    networks:
+      - gradout-network
+
+networks:
+  gradout-network:

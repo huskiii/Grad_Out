@@ -1,0 +1,188 @@
+{
+    "platform_name": "GradOut",
+    "language": {
+        "english": "英文",
+        "chinese": "中文"
+    },
+    "dashboard": {
+        "tag": "学生职业发展平台",
+        "title": [
+            "你的职业生涯",
+            "从这里开始"
+        ],
+        "subtitle": "在为你打造的职业网络中，找到第一、第二、第三份工作。",
+        "loginButton": "登录",
+        "openProfile": "打开我的资料",
+        "exploreAlumni": "浏览校友",
+        "readiness": "职业准备度",
+        "inProgress": "进行中",
+        "startHere": "从这里开始",
+        "readinessItems": {
+            "profileTitle": "完善个人资料",
+            "profileText": "记录技能、经历和职业兴趣。",
+            "gapsTitle": "对比技能差距",
+            "gapsText": "了解下一步需要提升的能力。",
+            "recommendationsTitle": "使用推荐行动",
+            "recommendationsText": "把校友、课程和活动转化为职业发展证据。"
+        },
+        "featureCards": {
+            "profile": {
+                "title": "个人资料",
+                "label": "职业基础",
+                "description": "把专业、兴趣、活动和技能整理成清晰的学生职业资料。",
+                "viewAction": "查看资料",
+                "createAction": "创建资料"
+            },
+            "alumni": {
+                "title": "校友",
+                "label": "职业参考",
+                "description": "探索校友路径，发现与你的学位、技能和目标相关的故事。",
+                "action": "浏览校友"
+            },
+            "activities": {
+                "title": "课程与活动",
+                "label": "下一步规划",
+                "description": "寻找能弥补技能差距、增强个人资料的课程和校园机会。",
+                "action": "探索机会"
+            }
+        },
+        "profile": [
+            "创建个人资料，",
+            "寻找你的社区，",
+            "开启职业之路"
+        ],
+        "alumni": [
+            "与校友",
+            "建立联系"
+        ],
+        "activities": [
+            "课程与活动",
+            "助你提升技能"
+        ]
+    },
+    "login": {
+        "brandTitle": "清晰规划你的下一步。",
+        "brandSubtitle": "把个人资料、技能、校友故事、课程和活动连接成一条职业发展路径。",
+        "highlights": {
+            "skills": "技能差距",
+            "alumni": "校友参考",
+            "courses": "课程匹配"
+        },
+        "kicker": "学生职业平台",
+        "loginTitle": "欢迎回来",
+        "registerTitle": "创建账号",
+        "loginSubtitle": "登录后继续完善你的职业资料。",
+        "registerSubtitle": "注册后获取个性化推荐。",
+        "email": "邮箱",
+        "password": "密码",
+        "confirmPassword": "确认密码",
+        "loginButton": "登录",
+        "registerButton": "注册",
+        "noAccount": "还没有账号？",
+        "createOne": "创建账号",
+        "hasAccount": "已经有账号？",
+        "errors": {
+            "required": "请输入邮箱和密码",
+            "passwordMismatch": "两次输入的密码不一致",
+            "weakPassword": "密码至少 8 位，并包含大写字母、小写字母和数字",
+            "registerFailed": "注册失败",
+            "loginFailed": "登录失败",
+            "generic": "出错了，请稍后重试。"
+        },
+        "success": {
+            "register": "注册成功。现在可以登录。",
+            "welcome": "欢迎回来，{{email}}"
+        }
+    },
+    "profile": {
+        "programOfStudy": "所学专业",
+        "workExperiences": "工作经验",
+        "certifications": "证书",
+        "campusActivities": "校园活动",
+        "careerInterests": "职业兴趣",
+        "softSkills": "软技能",
+        "technicalSkills": "技术技能",
+        "edit": "编辑",
+        "create": "创建",
+        "save": "保存",
+        "cancel": "取消",
+        "currentSkills": "已有技能",
+        "skillGaps": "缺失技能",
+        "suggestedActions": "学习建议",
+        "upload": "上传",
+        "requiredError": "此项为必填",
+        "selectCareerError": "请选择职业兴趣",
+        "imageTypeError": "请选择图片文件",
+        "imageSizeError": "文件大小不能超过 5MB",
+        "technicalSkillsReset": "技术技能已根据新的职业兴趣重置",
+        "emptySkills": "还没有添加技能",
+        "emptySkillGaps": "暂无可显示的技能差距",
+        "alumniTestimonials": "校友故事",
+        "coursesAndActivities": "课程与活动",
+        "name": "姓名",
+        "degree": "学位",
+        "career": "职业",
+        "title": "标题",
+        "description": "描述",
+        "more": "更多",
+        "emptyAlumniRecommendation": "创建个人资料后即可解锁校友推荐。",
+        "emptyActivityRecommendation": "创建个人资料后即可解锁课程与活动推荐。",
+        "placeholders": {
+            "programOfStudy": "请输入你的专业",
+            "workExperiences": "请输入你的过往经历",
+            "certifications": "请输入你的证书"
+        }
+    },
+    "alumni": {
+        "title": "校友",
+        "directoryMode": "校友目录",
+        "recommendMode": "个性化推荐",
+        "subtitle": "探索毕业生路径，对比职业方向，找到与你目标匹配的故事。",
+        "searchPlaceholder": "搜索...",
+        "searchButton": "搜索",
+        "skill": "技能",
+        "degree": "学位",
+        "recommend": "推荐",
+        "cancelRecommend": "取消推荐",
+        "close": "关闭",
+        "prev": "上一页",
+        "next": "下一页",
+        "pageInfo": "第 {{current}} 页，共 {{total}} 页",
+        "loadError": "无法加载校友",
+        "empty": "没有符合当前筛选条件的校友",
+        "similarityScore": "相似度：{{score}}",
+        "profileRequired": "请先创建个人资料以获取个性化推荐。",
+        "loginRequired": "请先登录。"
+    },
+    "activity": {
+        "searchPlaceholder": "搜索课程名称或ID",
+        "button": "搜索",
+        "pageTitle": "课程与活动",
+        "pageSubtitle": "搜索能帮助你积累职业发展证据的学习机会和校园活动。",
+        "personalizedView": "个性化视图",
+        "allOpportunities": "全部机会",
+        "courseDescription": "按课程代码、级别、授课方式、先修要求和简介对比课程。",
+        "courseColumns": {
+            "code": "课程代码",
+            "name": "课程名称",
+            "uoc": "学分",
+            "faculty": "学院",
+            "level": "级别",
+            "terms": "学期",
+            "delivery": "授课方式",
+            "prerequisites": "先修要求",
+            "overview": "课程简介"
+        },
+        "courseLoadError": "无法加载课程，请稍后重试。",
+        "courseEmpty": "没有找到课程",
+        "activityLoadError": "无法加载活动，请稍后重试。",
+        "activityEmpty": "没有找到活动",
+        "all": "显示所有结果",
+        "recommend": "显示推荐结果",
+        "title": "活动",
+        "courseListTitle": "课程",
+        "detail": "活动详情",
+        "profileRequired": "请先创建个人资料以获取个性化推荐。",
+        "redirectToProfile": "正在跳转到个人资料页面..."
+    }
+}

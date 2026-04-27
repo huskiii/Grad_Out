@@ -1,0 +1,190 @@
+{
+    "platform_name": "GradOut",
+    "language": {
+        "english": "English",
+        "chinese": "Chinese"
+    },
+    "dashboard": {
+        "tag": "Student career development",
+        "title": [
+            "Your career",
+            "starts here"
+        ],
+        "subtitle": "Find your first, second, and third job on the career network built just for you.",
+        "loginButton": "Log in",
+        "openProfile": "Open my profile",
+        "exploreAlumni": "Explore alumni",
+        "readiness": "Career readiness",
+        "inProgress": "In progress",
+        "startHere": "Start here",
+        "readinessItems": {
+            "profileTitle": "Build profile",
+            "profileText": "Capture skills, experience, and career interests.",
+            "gapsTitle": "Compare skill gaps",
+            "gapsText": "Understand what to strengthen next.",
+            "recommendationsTitle": "Act on recommendations",
+            "recommendationsText": "Use alumni, courses, and activities as evidence."
+        },
+        "featureCards": {
+            "profile": {
+                "title": "Profile",
+                "label": "Career foundation",
+                "description": "Turn your program, interests, activities, and skills into a clear student career profile.",
+                "viewAction": "View profile",
+                "createAction": "Create profile"
+            },
+            "alumni": {
+                "title": "Alumni",
+                "label": "Career evidence",
+                "description": "Explore alumni pathways and discover stories aligned with your degree, skills, and goals.",
+                "action": "Browse alumni"
+            },
+            "activities": {
+                "title": "Courses & Activities",
+                "label": "Next step planning",
+                "description": "Find courses and campus opportunities that help close skill gaps and strengthen your profile.",
+                "action": "Explore options"
+            }
+        },
+        "profile": [
+            "Create a profile,",
+            "find your community,",
+            "build your career"
+        ],
+        "alumni": [
+            "Get connect",
+            "with your alumni"
+        ],
+        "activities": [
+            "Course &",
+            "Activities to",
+            "strengthen your",
+            "skills"
+        ]
+    },
+    "login": {
+        "brandTitle": "Build your next step with clarity.",
+        "brandSubtitle": "Connect your profile, skills, alumni stories, courses, and activities into one career development path.",
+        "highlights": {
+            "skills": "Skill gaps",
+            "alumni": "Alumni signals",
+            "courses": "Course matches"
+        },
+        "kicker": "Student career platform",
+        "loginTitle": "Welcome back",
+        "registerTitle": "Create your account",
+        "loginSubtitle": "Log in to continue building your career profile.",
+        "registerSubtitle": "Register to get personalized recommendations.",
+        "email": "Email",
+        "password": "Password",
+        "confirmPassword": "Confirm Password",
+        "loginButton": "Login",
+        "registerButton": "Register",
+        "noAccount": "Don’t have an account?",
+        "createOne": "Create one",
+        "hasAccount": "Already have an account?",
+        "errors": {
+            "required": "Please enter email and password",
+            "passwordMismatch": "Passwords do not match",
+            "weakPassword": "Password must be at least 8 characters, include uppercase, lowercase letters, and a number",
+            "registerFailed": "Register failed",
+            "loginFailed": "Login failed",
+            "generic": "Something went wrong. Please try again."
+        },
+        "success": {
+            "register": "Register success. You can log in now.",
+            "welcome": "Welcome back, {{email}}"
+        }
+    },
+    "profile": {
+        "programOfStudy": "Program of study",
+        "workExperiences": "Work experiences",
+        "certifications": "Certifications",
+        "campusActivities": "Campus Activities",
+        "careerInterests": "Career interests",
+        "softSkills": "Soft Skills",
+        "technicalSkills": "Technical Skills",
+        "edit": "Edit",
+        "create": "Create",
+        "save": "Save",
+        "cancel": "Cancel",
+        "currentSkills": "Current Skills",
+        "skillGaps": "Technical Skill Gaps",
+        "suggestedActions": "Suggested actions",
+        "upload": "Upload",
+        "requiredError": "This field is required",
+        "selectCareerError": "Please select a career interest",
+        "imageTypeError": "Please select an image file",
+        "imageSizeError": "File size cannot be larger than 5MB",
+        "technicalSkillsReset": "Technical skills have been reset for the new career interest",
+        "emptySkills": "No skills added yet",
+        "emptySkillGaps": "No skill gaps to show yet",
+        "alumniTestimonials": "Alumni Testimonials",
+        "coursesAndActivities": "Courses and Activities",
+        "name": "Name",
+        "degree": "Degree",
+        "career": "Career",
+        "title": "Title",
+        "description": "Description",
+        "more": "More",
+        "emptyAlumniRecommendation": "Create a profile to unlock alumni recommendations.",
+        "emptyActivityRecommendation": "Create a profile to unlock course and activity recommendations.",
+        "placeholders": {
+            "programOfStudy": "Enter your program of study",
+            "workExperiences": "Enter your previous experiences",
+            "certifications": "Enter your certifications"
+        }
+    },
+    "alumni": {
+        "title": "Alumni",
+        "directoryMode": "Alumni directory",
+        "recommendMode": "Personalized recommendations",
+        "subtitle": "Explore graduate pathways, compare career directions, and find stories that match your goals.",
+        "searchPlaceholder": "Search...",
+        "searchButton": "Search",
+        "skill": "Skill",
+        "degree": "Degree",
+        "recommend": "Recommendation",
+        "cancelRecommend": "Cancel Recommendation",
+        "close": "Close",
+        "prev": "Prev",
+        "next": "Next",
+        "pageInfo": "Page {{current}} of {{total}}",
+        "loadError": "Unable to load alumni",
+        "empty": "No alumni match the current filters",
+        "similarityScore": "Similarity Score: {{score}}",
+        "profileRequired": "Please create your profile first to get personalized recommendations.",
+        "loginRequired": "Please login first."
+    },
+    "activity": {
+        "searchPlaceholder": "Search by course name or code...",
+        "button": "Search",
+        "courseListTitle": "Course List",
+        "pageTitle": "Courses & Activities",
+        "pageSubtitle": "Search learning opportunities and campus activities that help you build stronger career evidence.",
+        "personalizedView": "Personalized view",
+        "allOpportunities": "All opportunities",
+        "courseDescription": "Compare courses by code, level, delivery, prerequisites, and overview.",
+        "courseColumns": {
+            "code": "Course Code",
+            "name": "Course Name",
+            "uoc": "UoC",
+            "faculty": "Faculty",
+            "level": "Level",
+            "terms": "Terms",
+            "delivery": "Delivery",
+            "prerequisites": "Prerequisites",
+            "overview": "Overview"
+        },
+        "courseLoadError": "Courses could not be loaded. Please try again.",
+        "courseEmpty": "No courses found",
+        "activityLoadError": "Activities could not be loaded. Please try again.",
+        "activityEmpty": "No activities found",
+        "all": "Show All",
+        "recommend": "Show Recommend",
+        "title": "Activities",
+        "detail": "Detail",
+        "profileRequired": "Please create your profile first to get personalized recommendations.",
+        "redirectToProfile": "Redirecting to profile page..."
+    }
+}

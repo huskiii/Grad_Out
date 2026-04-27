@@ -1,0 +1,41 @@
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  align-items: flex-end;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+  padding: 1rem;
+}
+
+.filter-block {
+  display: flex;
+  min-width: 190px;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.filter-label {
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.filter-select {
+  width: 100%;
+}
+
+.recommend-button {
+  width: 100%;
+  min-height: 32px;
+  font-weight: 700;
+}
+
+@media (max-width: 540px) {
+  .filter-block {
+    min-width: 100%;
+  }
+}

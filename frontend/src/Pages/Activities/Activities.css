@@ -1,0 +1,38 @@
+.activities-container {
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
+.activities-page {
+  padding: clamp(1.5rem, 4vw, 3rem) 0;
+}
+
+.activities-hero {
+  margin-bottom: 1.5rem;
+}
+
+.activities-mode-tag {
+  margin-bottom: 0.7rem;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.activities-hero h1 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.05;
+}
+
+.activities-hero p {
+  max-width: 720px;
+  margin: 0.8rem 0 0;
+  color: var(--color-muted);
+  line-height: 1.65;
+}
+
+.courselist-wrapper,
+.activities-wrapper {
+  width: 100%;
+  margin-top: 1rem;
+}

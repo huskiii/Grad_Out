@@ -1,0 +1,106 @@
+.course-list-container,
+.activities-cards-container {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+  padding: clamp(1rem, 3vw, 1.4rem);
+  color: var(--color-text);
+}
+
+.course-list-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.9fr);
+  gap: 1rem;
+  align-items: end;
+  margin-bottom: 1rem;
+}
+
+.course-list-title,
+.activities-title {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 1.35rem;
+}
+
+.course-list-header p {
+  margin: 0.45rem 0 0;
+  color: var(--color-muted);
+  line-height: 1.55;
+}
+
+.course-search-actions {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.searchbar-container {
+  width: 100%;
+}
+
+.course-loading,
+.activities-loading,
+.activities-empty {
+  display: flex;
+  min-height: 220px;
+  align-items: center;
+  justify-content: center;
+}
+
+.activities-title {
+  margin-bottom: 1rem;
+}
+
+.activity-card {
+  border-radius: var(--radius-md);
+  border-color: var(--color-border);
+}
+
+.activity-card .ant-card-head {
+  min-height: 56px;
+}
+
+.activity-card .ant-card-body {
+  display: flex;
+  min-height: 210px;
+  flex-direction: column;
+}
+
+.activity-card-title {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 800;
+}
+
+.activity-desc {
+  display: -webkit-box;
+  flex: 1;
+  line-clamp: 5;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 1rem;
+  color: var(--color-muted);
+  line-height: 1.6;
+}
+
+.activity-button {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+@media (max-width: 860px) {
+  .course-list-header {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 580px) {
+  .course-search-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

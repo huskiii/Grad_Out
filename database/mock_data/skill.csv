@@ -1,0 +1,227 @@
+id,skill
+1,Structural Analysis
+2,AutoCAD
+3,Finite Element Analysis
+4,Building Codes Compliance
+5,Civil 3D
+6,Surveying
+7,Geotechnical Investigation
+8,Construction Project Management
+9,SolidWorks
+10,Mechanical Design
+11,Manufacturing Processes
+12,Power Systems
+13,Electrical Circuit Design
+14,PLC Programming
+15,AutoCAD Electrical
+16,Transport Modelling
+17,Traffic Flow Analysis
+18,GIS Mapping
+19,Urban Planning Software
+20,Medical Device Design
+21,Biomechanics
+22,Medical Imaging
+23,Bioinstrumentation
+24,Project Scheduling
+25,Resource Allocation
+26,Risk Management
+27,Cost Estimation
+28,Water Quality Analysis
+29,Environmental Impact Assessment
+30,Air Pollution Modelling
+31,Soil Remediation
+32,Solar PV System Design
+33,Wind Resource Assessment
+34,Energy Modelling
+35,Grid Integration
+36,Project Bidding
+37,Technical Report Writing
+38,Contract Management
+39,Engineering Calculations
+40,Financial Modelling
+41,Equity Valuation
+42,Excel (Advanced)
+43,Data Visualization
+44,Market Analysis
+45,Digital Marketing
+46,Brand Strategy
+47,SEO/SEM
+48,Financial Reporting
+49,Tax Accounting
+50,Bookkeeping
+51,Audit Preparation
+52,Strategy Analysis
+53,Market Research
+54,Business Process Modelling
+55,PowerPoint (Advanced)
+56,Business Plan Development
+57,Market Validation
+58,Budget Forecasting
+59,Product Development
+60,Product Roadmapping
+61,User Story Mapping
+62,Agile Methodologies
+63,SQL
+64,Statistical Analysis
+65,Python (for data analysis)
+66,Supply Chain Optimization
+67,Inventory Management
+68,Process Improvement
+69,ERP Systems
+70,Logistics Management
+71,Forecasting
+72,Warehouse Management Systems
+73,Procurement Analysis
+74,HRIS
+75,Payroll Processing
+76,Employment Law Compliance
+77,Compensation Analysis
+78,Diagnosis
+79,Clinical Procedures
+80,Patient Management
+81,Medical Record Documentation
+82,Medication Administration
+83,Patient Assessment
+84,Wound Care
+85,IV Therapy
+86,Epidemiological Analysis
+87,Statistical Software (SPSS/Stata)
+88,Policy Development
+89,Health Survey Design
+90,Dispensing Medications
+91,Pharmacology
+92,Prescription Verification
+93,Drug Interaction Analysis
+94,Clinical Trial Design
+95,Data Collection
+96,Protocol Development
+97,SPSS
+98,Rehabilitation Planning
+99,Manual Therapy Techniques
+100,Physical Assessment
+101,Exercise Prescription
+102,Psychological Assessment
+103,Case Documentation
+104,Intervention Planning
+105,Hematology Techniques
+106,Microscopy
+107,Sample Analysis
+108,Quality Control Procedures
+109,Health Economics Analysis
+110,Policy Writing
+111,Legislation Review
+112,Functional Assessment
+113,Adaptive Equipment Recommendation
+114,Therapeutic Intervention Planning
+115,Experimental Design
+116,Statistical Data Analysis
+117,Laboratory Techniques
+118,Scientific Writing
+119,Soil Sampling
+120,Water Analysis
+121,GIS
+122,Python (Data Science)
+123,Machine Learning
+124,Data Cleaning
+125,Big Data Tools
+126,Sample Preparation
+127,Equipment Calibration
+128,Lab Safety Protocols
+129,Analytical Testing
+130,Underwater Sampling
+131,Species Identification
+132,Ecological Modelling
+133,Marine GIS
+134,Lesson Planning
+135,Lab Demonstration
+136,Educational Technology
+137,Assessment Design
+138,Quantum Mechanics
+139,Computational Physics
+140,Data Analysis (Physics)
+141,Simulation Software
+142,Chromatography
+143,Organic Synthesis
+144,Analytical Chemistry
+145,Spectroscopy
+146,Cell Culture
+147,Genetic Engineering
+148,Molecular Cloning
+149,Protein Purification
+150,Field Survey Methods
+151,Biodiversity Assessment
+152,Population Modelling
+153,Remote Sensing
+154,Python Programming
+155,Algorithms & Data Structures
+156,Version Control (Git)
+157,Unit Testing
+158,HTML/CSS/JavaScript
+159,Web Frameworks (React/Django)
+160,REST API Development
+161,Responsive Design
+162,Penetration Testing
+163,Network Security
+164,Vulnerability Assessment
+165,SIEM Tools
+166,Project Scheduling Software
+167,Resource Planning
+168,Requirements Gathering
+169,AWS/Azure/GCP
+170,Cloud Security
+171,Containerization (Docker/Kubernetes)
+172,Infrastructure as Code
+173,Model Deployment
+174,TensorFlow/PyTorch
+175,Feature Engineering
+176,Model Evaluation
+177,Systems Modelling
+178,Requirements Analysis
+179,BPMN
+180,CI/CD Pipelines
+181,Container Orchestration
+182,Infrastructure Automation
+183,Monitoring Tools
+184,Wireframing
+185,Prototyping Tools (Figma/Sketch)
+186,User Research
+187,Interaction Design
+188,News Writing
+189,Investigative Reporting
+190,Interview Techniques
+191,Digital Publishing
+192,Copyediting
+193,Proofreading
+194,Layout Design
+195,Content Management Systems
+196,Creative Writing
+197,Manuscript Editing
+198,Research for Writing
+199,Story Structuring
+200,Art Curation
+201,Exhibition Planning
+202,Artwork Conservation
+203,Art Acquisition
+204,Stage Acting
+205,Script Analysis
+206,Improvisation Techniques
+207,Voice Modulation
+208,Case Management
+209,Needs Assessment
+210,Community Outreach
+211,Social Services Documentation
+212,Adobe Creative Suite
+213,Typography
+214,Brand Identity Design
+215,Illustration
+216,Press Release Writing
+217,Media Relations
+218,Crisis Communication
+219,Event Coordination
+220,Event Planning
+221,Budget Management
+222,Vendor Coordination
+223,Event Logistics
+224,Lecture Delivery
+225,Curriculum Development
+226,Scholarly Research

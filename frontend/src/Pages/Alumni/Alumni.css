@@ -1,0 +1,75 @@
+.app-container {
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
+.app-main {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: clamp(1.5rem, 4vw, 3rem) 0;
+}
+
+.alumni-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 420px);
+  gap: 1.5rem;
+  align-items: end;
+  margin-bottom: 1.5rem;
+}
+
+.alumni-mode-tag {
+  margin-bottom: 0.7rem;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.app-title {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.05;
+}
+
+.alumni-hero p {
+  max-width: 640px;
+  margin: 0.8rem 0 0;
+  color: var(--color-muted);
+  line-height: 1.65;
+}
+
+.alumni-search {
+  width: 100%;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.alumni-loading,
+.alumni-empty {
+  display: flex;
+  min-height: 360px;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-md);
+  background: #fff;
+}
+
+.alumni-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 780px) {
+  .alumni-hero {
+    grid-template-columns: 1fr;
+  }
+}
